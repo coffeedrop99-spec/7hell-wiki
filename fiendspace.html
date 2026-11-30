@@ -583,6 +583,17 @@
   body.t-igor #ptitle { color: #c2185b; }
   body.t-igor .blurb h4 { color: #c2185b; }
   body.t-igor .cmt { border-top-color: #f6b3cc; }
+  /* ward: department blue */
+  body.t-ward { background: #0c1c33; }
+  body.t-ward #shell { background: #f4f6f9; color: #1d2a3a; }
+  body.t-ward #profile a { color: #1f4e8c; }
+  body.t-ward .pbox { border-color: #1f4e8c; }
+  body.t-ward .pbox .bh { background: #1f3a63; color: #e8c34a; letter-spacing: 1px; }
+  body.t-ward .details-tbl td.k { background: #dfe6f0; color: #1f3a63; }
+  body.t-ward .details-tbl tr:nth-child(even) td.v { background: #eef2f7; }
+  body.t-ward #ptitle { color: #1f3a63; }
+  body.t-ward .blurb h4 { color: #1f4e8c; }
+  body.t-ward .cmt { border-top-color: #c9d4e3; }
   /* themed pages: commenter names follow the page's text colour so they stay readable */
   body[class*="t-"] .cmt .who { color: inherit; }
 </style>
@@ -2497,6 +2508,67 @@ var PROFILES = {
     ]}
   },
 
+  ward: {
+    theme: 't-ward',
+    handle: 'DWard_NMPD',
+    title: 'Officer Daniel Ward',
+    pic: 'img/characters/DanielWard.png',
+    meta: { sex: 'Male', age: '32', loc: 'Northside Marsten', lastLogin: '10/28/2004', memberSince: '03/2004' },
+    mood: 'on duty',
+    song: { title: 'Bobcaygeon', by: 'The Tragically Hip', url: 'https://open.spotify.com/search/Tragically%20Hip%20Bobcaygeon' },
+    extended: "Officer Ward is in your extended network. Drive safe.",
+    blog: [
+      { date: 'Oct 28 2004', title: 'Community Safety Tip: Halloween', mood: 'professional', body: [
+        "Trick-or-treaters should carry a flashlight and travel in groups. Drivers, slow down on residential streets between 5 and 9 PM.",
+        "Parents: check the candy. Teenagers: the Marsten water tower is not a recreational structure. It has never been a recreational structure. Have a safe night."
+      ] },
+      { date: 'Aug 2004', title: 'Re: the vacation photo', mood: 'patient', body: [
+        "It has been brought to my attention that a number of people have opinions about my vacation photo.",
+        "The water was cold. That is all I will be saying on the matter."
+      ] },
+      { date: 'Jun 2004', title: 'Back from vacation', mood: 'rested', body: [
+        "First week off in four years. Rented a boat. Caught nothing. Slept nine hours a night, which my body did not know what to do with.",
+        "Back on nights as of Monday. Photos in the album. One photo."
+      ] }
+    ],
+    about: "Officer, Northside Marsten Police Department. Badge 417. Twelve years of service. If you see something, say something. The non-emergency line is in the phone book.",
+    meet: "Residents with information. The rest of you, drive safe.",
+    interests: {
+      'General': "fishing (badly). a clean cruiser. woodworking. getting home before sunrise",
+      'Music': "The Hip. Blue Rodeo. Whatever the dispatcher has on",
+      'Movies': "Heat",
+      'Heroes': "Chief Shaffer"
+    },
+    pics: [
+      { src: 'img/fiendspace-pics/ward-1.jpg', cap: "Vacation, June. First week off in four years. The water was cold." }
+    ],
+    friendCount: 47,
+    top8: [
+      { pic: null, label: 'Chief Shaffer', dead: "the chief's page is one photo of the department softball team, 1998. he's holding the trophy. he has never changed it." },
+      { pic: null, label: 'Northside Marsten PD', dead: "the department's official page. it posts road closures and nothing else." },
+      { pic: 'img/characters/Holden.png', label: 'holden_s', dead: "this profile is private. reason given: \"he isn't even from here.\"" },
+      { ref: 'store', label: '7-Hell (patrol)' },
+      { pic: null, label: '', dead: '' },
+      { pic: null, label: '', dead: '' },
+      { pic: null, label: '', dead: '' },
+      { pic: null, label: '', dead: '' }
+    ],
+    comments: { shown: 12, total: 143, list: [
+      { who: 'DWard_NMPD', when: 'Oct 29 2004 7:02 AM', txt: 'Have a good night, son.' },
+      { who: 'sk8_tyler', when: 'Oct 29 2004 1:17 AM', txt: '417' },
+      { who: 'nate', when: 'Oct 2004', txt: 'nice boat' },
+      { who: 'jas_hatfield', when: 'Sep 2004', txt: 'Southside is still waiting on that callback. — J' },
+      { who: 'NorthsideMarstenPD', when: 'Aug 2004', txt: 'REMINDER: Officers are asked not to post vacation photos to personal web pages. In uniform or otherwise. Especially otherwise. — NMPD Admin' },
+      { who: 'chief_jshaffer', when: 'Aug 2004', txt: "Good to see you finally took some time off, Danny. Now take the picture down before the Christmas party. — Chief" },
+      { who: 'holden_s', when: 'Jul 2004', txt: "great vacation pics, Dan. next time bring a sock. :) — H" },
+      { who: 'holden_s', when: 'Jul 2004', txt: "(the sock is for morale.) — H" },
+      { who: 'gaige', when: 'Jul 2004', txt: 'hi officer!!! just saying hi!!! for no reason!!! we dont have anything!!! (we dont have anything) rawr xD' },
+      { who: 'kaleb', when: 'Jul 2004', txt: "big fan of the work officer. unrelated but if somebody WERE to have candy that was also kind of a glowstick that's legal right. asking for a friend. the friend is not me. PLUR" },
+      { who: 'x_eryx_x', when: 'Jul 2004', txt: "i dont even know what drugs are. i'm 19. i write poetry" },
+      { who: 'peter', when: 'Jul 2004', txt: '..' }
+    ]}
+  },
+
   maisy: {
     theme: 't-maisy',
     handle: 'xmaisyx',
@@ -2641,6 +2713,7 @@ function findFiend() {
               tyler: 'tyler', nate: 'nate', dylan: 'dylan', jasper: 'jasper', jas: 'jasper', dallas: 'dallas',
               vesper: 'vesper', oscar: 'oscar', cory: 'cory', jermaine: 'jermaine', orlando: 'orlando',
               collin: 'collin', jett: 'jett', colton: 'colton', igor: 'igor',
+              ward: 'ward', 'officer ward': 'ward', daniel: 'ward', 'daniel ward': 'ward', '417': 'ward',
               ashley: 'ashley', ash: 'ashley' };
   if (map[q] === '__russell') { alert('1 result found.\n\nthis account is inactive.'); return; }
   if (map[q] === '__holden') { alert('1 result found.\n\nholden_s\nthis profile is private.\n\nreason given: "he isn\'t even from here."'); return; }
