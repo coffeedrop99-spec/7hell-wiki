@@ -1411,3 +1411,55 @@ html.glitching body::after {
 }
 .tl-who:hover { color: var(--accent); border-bottom-color: var(--accent); }
 @media (max-width: 600px) { .tl-now { padding: 1.1rem 1rem 0.4rem; } }
+
+
+/* ── HELP PAMPHLET ────────────────────────────── */
+.help-panel { max-height: 88vh; overflow-y: auto; }
+.help-sec {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #e05c3a;
+  border-top: 1px dashed #3a1208;
+  padding-top: 0.9rem;
+  margin: 1.2rem 0 0.7rem;
+}
+.help-note {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  font-style: italic;
+  margin-bottom: 0.7rem;
+}
+.help-quiz { list-style: none; counter-reset: hq; }
+.help-quiz li {
+  counter-increment: hq;
+  display: flex;
+  gap: 0.6rem;
+  font-size: 0.85rem;
+  color: var(--text);
+  line-height: 1.55;
+  margin-bottom: 0.5rem;
+}
+.help-quiz li::before {
+  content: counter(hq) ".";
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-dim);
+  min-width: 1.1rem;
+  padding-top: 0.15rem;
+}
+.hq-box { font-family: var(--font-mono); color: var(--text-muted); }
+.hq-checked .hq-box { color: var(--red); }
+.hq-checked { color: var(--text-muted) !important; }
+.help-result {
+  margin-top: 1rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid #3a1208;
+  background: rgba(204,34,0,0.05);
+  border-radius: var(--radius);
+}
+.help-result p { font-size: 0.85rem; color: var(--text); line-height: 1.6; margin-bottom: 0.5rem; }
+.help-result p:last-child { margin-bottom: 0; }
+.help-result strong { color: #e05c3a; font-weight: normal; font-family: var(--font-mono); font-size: 0.74rem; letter-spacing: 0.04em; }
+.help-result-small { font-size: 0.7rem !important; color: var(--text-dim) !important; font-style: italic; }

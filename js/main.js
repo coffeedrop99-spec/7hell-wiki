@@ -250,19 +250,40 @@ function buildHelpButton() {
   overlay.innerHTML = `
     <div class="help-panel">
       <button class="help-close" aria-label="Close">✕</button>
-      <p class="help-eyebrow">Marsten Community Assistance</p>
+      <p class="help-eyebrow">Marsten Community Assistance · Pamphlet No. 7</p>
       <h2 class="help-title">DO NOT PANIC</h2>
       <p class="help-flicker"><span class="hf-a">HELP IS ON THE WAY</span><span class="hf-b">HELP IS NOT COMING</span></p>
+
+      <div class="help-sec">Our Information</div>
       <ul class="help-list">
         <li>Most disappearances resolve themselves.</li>
         <li>If you have noticed a pattern, stop noticing it.</li>
-        <li>The auditor's visits are routine. His schedule is not your concern.</li>
         <li>Do not swim in Queasy Lake. There is no particular reason.</li>
         <li>Officer Ward is available around the clock and is very helpful.</li>
         <li>The plaza is not for sale. Stop asking.</li>
-        <li>If you feel you are being watched, consider that you may simply be interesting.</li>
       </ul>
-      <p class="help-footer">This page is maintained by no one. Last reviewed: 1992.</p>
+
+      <div class="help-sec">Self-Check: Are You Being Watched?</div>
+      <p class="help-note">Read each question. Answer honestly, in your head. Do not answer out loud.</p>
+      <ol class="help-quiz">
+        <li><span class="hq-box">☐</span>Do you feel watched on the walk home, even when the street is empty?</li>
+        <li><span class="hq-box">☐</span>Do you see antlers in the trees?</li>
+        <li><span class="hq-box">☐</span>Were they closer than last time?</li>
+        <li><span class="hq-box">☐</span>Has someone stood at the edge of the trees, very still, and not looked away when your headlights hit them?</li>
+        <li><span class="hq-box">☐</span>Has the woods ever gone quiet all at once, like something asked it to?</li>
+        <li><span class="hq-box">☐</span>Do you take the same route home every night?</li>
+        <li><span class="hq-box">☐</span>Did you count the deer by the road, and get a different number the second time?</li>
+        <li class="hq-checked"><span class="hq-box">☒</span>Has someone already checked a box on this pamphlet?</li>
+      </ol>
+
+      <div class="help-result">
+        <p><strong>If you answered yes to any question:</strong> You are not in danger. Do not run. Running is very interesting to watch.</p>
+        <p>Stand still. Lower your eyes. Wait. It will lose interest.</p>
+        <p class="help-result-small">It usually loses interest.</p>
+        <p><strong>If you answered no to every question:</strong> Read them again, slower.</p>
+      </div>
+
+      <p class="help-footer">Please return this pamphlet to the rack. This page is maintained by no one. Last reviewed: 1992.</p>
     </div>`;
 
   function openHelp() {
