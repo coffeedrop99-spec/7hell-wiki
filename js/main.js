@@ -234,6 +234,9 @@ document.addEventListener('DOMContentLoaded', () => {
   setupFilters();
   buildStartHere();
   buildHelpButton();
+  // Deep links like characters.html#sancho open that character's card
+  const hashId = decodeURIComponent(location.hash.slice(1));
+  if (hashId && backdrop) openModalById(hashId);
 });
 
 // ── EMERGENCY "HELP" ─────────────────────────────────────
@@ -325,7 +328,8 @@ function buildStartHere() {
       <div class="starthere-section">
         <div class="starthere-label">What's going on right now</div>
         <ul>
-          <li>Russell, a longtime regular, stopped showing up. Nobody filed anything.</li>
+          <li>Russell, a longtime regular, turned up dead at the Industrial Port. No arrest. No answers.</li>
+          <li>A cop shot Sancho inside the store. The town shrugged. His friends didn't.</li>
           <li>Nobody — <em>nobody</em> — talks about the old staff retreats.</li>
           <li>The auditor's visits keep running longer. Gary has started keeping a notebook of his advice.</li>
           <li>The whole plaza is owned by a holding company that refuses to sell. At any price. To anyone.</li>
@@ -337,7 +341,7 @@ function buildStartHere() {
 
       <div class="starthere-section">
         <div class="starthere-label">How to use this wiki</div>
-        <p><a href="characters.html">Characters</a> — click a card, then click the relationship tags to hop through the web. <a href="locations.html">Locations</a> — who hangs out where. <a href="lore.html">Lore</a> — the rules of the town. Pick whoever looks fun and pull the thread.</p>
+        <p><a href="characters.html">Characters</a> — click a card, then click the relationship tags to hop through the web. <a href="locations.html">Locations</a> — who hangs out where. <a href="lore.html">Lore</a> — the rules of the town. <a href="timeline.html">Timeline</a> — the two-minute catch-up on what's happened so far. Pick whoever looks fun and pull the thread.</p>
       </div>
     </div>`;
 

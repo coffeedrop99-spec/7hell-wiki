@@ -66,6 +66,7 @@ const CHARACTERS = [
       { id: 'graham',  name: 'Graham',  note: 'His late father. Gary rarely talks about him — keeps his old Super Nintendo instead of memories.' },
     ],
     details: {
+      "Lately": "Got promoted over the store's other managers, Dallas included. A raise, real say over hiring, and his name on something official. The regional auditor put in a good word. First hire with the new power: Sancho.",
       'Appearance': '5\'8", scrawny, pale. Soft features and a constant worried crease between his eyebrows. Chronic blusher.',
       'Coping': 'Expert-level Minesweeper. The back office is where he goes to spiral in private.',
       'Home': 'Still lives in his childhood bedroom. Step-dad Sidney has been in his life for a decade. Gary has his late father\'s Super Nintendo.',
@@ -162,6 +163,7 @@ const CHARACTERS = [
     desc: 'Clean-cut, efficient, unfailingly polite. Nobody can remember when he started — he\'s been there longer than almost anyone still on staff. Things just get done when Zak is around. Now Gary has him training the new hire, and the auditor has started paying attention to her. Zak has noticed.',
     traits: ['Calm', 'Observant', 'Evasive', 'Protective', 'Afraid'],
     relationships: [
+      { id: "evangeline", name: "Evangeline", note: "Says they go way back. He won't talk about her." },
       { id: 'gary',    name: 'Big Gary',   note: 'Trusts Zak almost blindly. Has no idea how much Zak quietly carries for him.' },
       { id: 'miller',  name: 'Dr. Miller', note: 'Miller cannot classify him. This is the one thing that genuinely disturbs Miller.' },
       { id: 'holden',  name: 'Holden',     note: 'Holden is convinced Zak is running a long con. He keeps poking.' },
@@ -169,6 +171,7 @@ const CHARACTERS = [
       { id: 'sawyer',  name: 'Sawyer White', note: 'Zak pays very close attention whenever the auditor visits. He has never said why.' },
     ],
     details: {
+      "Lately": "Slower to recover when something startles him. A sweet Southern woman named Evangeline is in town asking about him, and Zak, who never rattles, goes quiet every time her name comes up.",
       'Appearance': 'Well-groomed Korean man, warm brown eyes, soft features. Always looks put-together — conspicuously out of place with the rest of the store.',
       'The gap': 'Parks somewhere different every shift. Takes different routes home. Different doors in, different doors out. No one can confirm his arrival or departure times. There is no pattern — and that is the pattern.',
       'The training': 'His trainees\' break times shift. Their exits vary. Their tasks rotate nightly. They come out competent and impossible to predict. He will not explain this.',
@@ -188,6 +191,7 @@ const CHARACTERS = [
     desc: 'Observant, analytical, and devastatingly accurate. Delivers cutting assessments in a calm monotone while doing sudoku. Considers 7-Hell temporary. Has been here two years.',
     traits: ['Analytical', 'Dry', 'Accurate', 'Ironically stuck'],
     details: {
+      "Lately": "Gary got promoted over him. Dallas calls it \"a scheduling technicality\" and changes the subject. Sudoku has gotten noticeably more aggressive.",
       'Method': 'Doesn\'t exaggerate. Makes accurate, unflattering observations in a tone that makes them worse.',
       'Weakness': 'Completely folds when trying to impress women. Becomes inconsistent and accommodating.',
       'Family': 'Son of Collin. Quiet, mutual disappointment on both sides.',
@@ -705,6 +709,7 @@ const CHARACTERS = [
       { id: 'jasper', name: 'Jasper', note: 'Jasper sees straight through him. The feeling is mutual.' },
     ],
     details: {
+      "Badge": "417. Tyler knows it by heart and says it under his breath whenever Ward walks in.",
       'Reputation': 'Most residents trust Officer Ward. He\'s good with victims, remembers names, responds quickly. This is the armor.',
       'Corruption': 'Plants evidence. Fabricates probable cause. Drives past specific locations he has no patrol reason to be near. Keeps notes. Hums Frank Sinatra while doing all of it.',
       'Companion': 'K-9 partner named Daisy. He softens noticeably around her. She likes everyone.',
@@ -735,6 +740,7 @@ const CHARACTERS = [
     desc: 'Blonde mop-head, backwards snapback, cheap digital camera. Friendly, clingy, desperate for somewhere to belong. Follows Dylan and Nate everywhere. Films everything. Suggests bad ideas constantly.',
     traits: ['Friendly', 'Clingy', 'Chronically filming', 'One bad idea from disaster'],
     details: {
+      "Lately": "Left arm in a cast after a fall off the water tower ladder. Officer Ward says Tyler ran from routine questions and climbed on his own. Tyler's friends don't buy it. Still filming, one-handed.",
       'Goal': '"Content." The exact definition remains unclear.',
       'Role': 'Fills the silences Dylan creates. Uses Nate as a sounding board. Frequently ends up somewhere he shouldn\'t be.',
       'Camera': 'Almost always in his hands.',
@@ -772,6 +778,7 @@ const CHARACTERS = [
       { id: 'cassy', name: 'Cassy Anderson', note: 'Regular turf war over the 7-Hell dumpsters. She hunts rats professionally; he digs for anything shiny or edible. Neither will cede the territory.' },
     ],
     details: {
+      "Lately": "Got shot in the shoulder by Holden Shaffer inside 7-Hell. Lived. Swears he knows exactly why it happened, and most of town thinks he's cracked. Now works at 7-Hell, because Gary hired him. He shows up. He's proud of that.",
       'Appearance': 'Albino raccoon demi-human. Oversized skate clothes. Athletic without looking disciplined.',
       'Behavior': 'Touches everything left unattended. Pockets "interesting" objects (usually returns them). Challenges people to arm wrestling without context.',
       'Where he is': 'Nobody is ever sure. He appears wherever chaos is happening.',
@@ -958,11 +965,13 @@ const CHARACTERS = [
     desc: 'Human. 6\'3", reddish-brown hair, light green eyes, boyishly handsome with freckles and deep dimples. Looks like a trustworthy college intern. His family shipped him to Northside Marsten after one too many scandals, expecting it to humble him. It did not.',
     traits: ['Charming (on surface)', 'Manipulative', 'Corrupt', 'Wolf in sheep\'s clothing'],
     relationships: [
+      { id: "evangeline", name: "Evangeline", note: "He's the reason she's in Marsten. They have an arrangement." },
       { id: 'daniel', name: 'Daniel Ward', note: 'His partner. They enable each other\'s corruption seamlessly.' },
       { id: 'jasper', name: 'Jasper',      note: 'Jasper despises him openly. Holden finds it annoying.' },
       { id: 'zak',    name: 'Zak',         note: 'Convinced Zak is running a long con. Keeps poking at him.' },
     ],
     details: {
+      "Lately": "Shot Sancho inside 7-Hell, in front of Gary and Romeo. Calls it self-defense. His uncle, the Chief, is just glad he's safe. Sancho's friends and Jasper look at him like they know something.",
       'Public face': 'Warm, approachable, slightly bashful. Most people genuinely like him on first meeting.',
       'Reality': 'Elitist, sadistic, deeply comfortable with abuse of power. Views Northside Marsten as his personal playground.',
       'Corruption': 'Fabricates reports, creates plausible deniability. Has quietly buried cases that should not have stayed buried.',
@@ -984,6 +993,7 @@ const CHARACTERS = [
       { id: 'jett',   name: 'Jett Bear', note: 'Same 3 AM hours, same curb. Cigarettes and comfortable silence, a couple nights a week, for years. Neither would call it friendship. It\'s friendship.' },
     ],
     details: {
+      "Lately": "Believes Sancho. Never liked Holden, and now he's watching him full-time.",
       'Role': 'Southside PD border precinct. Low-key affiliated with the Rig.',
       'At 7-Hell': 'Regular late-night presence. Watches things.',
       'On Holden': 'Blunt, dry, and protective of Southside residents. Not afraid to drag Holden into the dirt if it comes to it.',
@@ -1185,6 +1195,22 @@ const CHARACTERS = [
       'Town function': 'The person people quietly go to for a séance, a Ouija board, or "I think there\'s something wrong with my apartment." Plays every request completely straight. Nothing has ever actually been confirmed real — he believes regardless.',
       'Temper': 'Calm-aggressive if provoked — especially around the Deal Dungeon. Gets in someone\'s face smiling and tells them their ancestors are disappointed in them. Never raises his voice. Worse for it.',
       'Avoids': 'The ConXtion, entirely. Not his scene.',
+    }
+  },
+  {
+    id: 'evangeline', name: 'Evangeline', age: null,
+    role: 'New in Town',
+    faction: 'npc',
+    img: null,
+    desc: 'Floral dresses, long blonde hair, a warm Southern drawl that sticks out a mile in a Canadian town. Always seems to be baking something. Charming to everyone she meets. Asks around about Zak like they go way back.',
+    traits: ['Sweet', 'Old-fashioned', 'Mannered', 'Always somehow nearby'],
+    relationships: [
+      { id: 'zak', name: 'Zak', note: "Says they go way back. Talks about him with a warmth that's maybe a little much. Zak goes quiet whenever her name comes up." },
+      { id: 'holden', name: 'Holden Shaffer', note: "He's the reason she's in Marsten. They have an arrangement. Each of them is pretty sure they're the one using the other." },
+    ],
+    details: {
+      'First seen': 'Chapter IX, Fall 2004.',
+      'Reputation': 'Sweet as pie. Nobody in Marsten has a single reason to think twice about her. Yet.',
     }
   },
 ];

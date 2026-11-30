@@ -1378,3 +1378,36 @@ html.glitching body::after {
   gap: 0.4rem;
   margin-top: 0.7rem;
 }
+
+
+/* ── TIMELINE TLDR ────────────────────────────── */
+.tl-now {
+  border: 1px solid var(--accent-dim);
+  background: rgba(184,255,2,0.03);
+  border-radius: var(--radius);
+  padding: 1.4rem 1.5rem 0.6rem;
+}
+.tl-now-label {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 1rem;
+}
+.tl-list { list-style: none; padding: 0; margin: 0; }
+.tl-list li {
+  padding: 0 0 1rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid var(--border);
+}
+.tl-list li:last-child { border-bottom: none; margin-bottom: 0; }
+.tl-list p { margin: 0 0 0.5rem; font-size: 0.9rem; line-height: 1.7; }
+.tl-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.4rem; }
+.tl-who {
+  color: var(--text);
+  text-decoration: none;
+  border-bottom: 1px dotted var(--accent-dim);
+}
+.tl-who:hover { color: var(--accent); border-bottom-color: var(--accent); }
+@media (max-width: 600px) { .tl-now { padding: 1.1rem 1rem 0.4rem; } }
