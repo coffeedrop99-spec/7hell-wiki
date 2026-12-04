@@ -1141,7 +1141,7 @@ const CHARACTERS = [
     id: 'vera', name: 'Vera Fisher', age: 33,
     role: 'Director — Fairview Property Group',
     faction: 'southside',
-    img: null,
+    img: 'img/characters/Vera.jpg',
     desc: 'Giraffe demi-human, Southside-born — and the only Southsider anyone can name who owns Northside property. Strikingly tall, blonde, lithe, pretty in the way people mention after meetings rather than during them. Answers questions with questions.',
     traits: ['Secretive', 'Patient', 'Unreadable', 'Watches the town'],
     relationships: [
