@@ -1201,7 +1201,7 @@ const CHARACTERS = [
     id: 'evangeline', name: 'Evangeline', age: null,
     role: 'New in Town',
     faction: 'npc',
-    img: null,
+    img: 'img/characters/Evangeline.jpg',
     desc: 'Floral dresses, long blonde hair, a warm Southern drawl that sticks out a mile in a Canadian town. Always seems to be baking something. Charming to everyone she meets. Asks around about Zak like they go way back.',
     traits: ['Sweet', 'Old-fashioned', 'Mannered', 'Always somehow nearby'],
     relationships: [
